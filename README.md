@@ -1,2 +1,3 @@
 # niko-abuladze.github.io
-Forwards old library links to niko-abuladze.github.io/Library
+
+Forwards old links to [Niko's Library](https://niko-abuladze.github.io/Library/).

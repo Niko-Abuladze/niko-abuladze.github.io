@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Niko's Library</title>
+<meta name="robots" content="noindex">
+<script>
+// Old links (lowercase /library/ and others) forward to the library at /Library/
+(function(){
+  var p = location.pathname, rest = "";
+  var m = p.match(/^\/library(\/.*)?$/i);
+  if (m) rest = (m[1] || "/").replace(/^\/+/, "");
+  location.replace("/Library/" + rest + location.search + location.hash);
+})();
+</script>
+<meta http-equiv="refresh" content="0; url=/Library/">
+</head><body style="background:#14100c;color:#e9dcc3;font-family:Georgia,serif;text-align:center;padding-top:20vh">
+<p>The library has moved. <a style="color:#d9b26a" href="/Library/">Open Niko's Library</a></p>
+</body></html>
